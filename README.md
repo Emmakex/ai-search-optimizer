@@ -1,5 +1,14 @@
 # AI Search Optimizer
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** AI search and llms.txt optimization for WordPress and WooCommerce.
+>
+> **ES:** Optimización de búsqueda con IA y llms.txt para WordPress y WooCommerce.
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 **AI Search & llms.txt Optimization for WordPress**
 
 [English](#english) · [Español](#español)
